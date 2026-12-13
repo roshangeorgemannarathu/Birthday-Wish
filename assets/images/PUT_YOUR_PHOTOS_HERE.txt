@@ -1,0 +1,1 @@
+Add your own birthday photos here. Update the image paths in index.html.

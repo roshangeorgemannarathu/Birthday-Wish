@@ -1,0 +1,658 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7f8">
+  <meta name="description" content="A little birthday world made with love for a very special friend.">
+  <title>Happy Birthday, Dear Theresa ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- HERO BACKGROUND IMAGE -->
+  <style>
+    .hero-section {
+      position: relative;
+      isolation: isolate;
+      background-image: linear-gradient(
+        rgba(255, 247, 248, 0.78),
+        rgba(255, 247, 248, 0.84)
+      ), url("assets/images/background.jpeg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    /* BACKGROUND IMAGE FOR THE REVEALED SURPRISE MESSAGE */
+    .surprise-message {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      background-image: url("assets/images/5.jpeg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .surprise-message::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: rgba(45, 18, 35, 0.62);
+      pointer-events: none;
+    }
+
+    .surprise-message .message-stamp,
+    .surprise-message h3,
+    .surprise-message p,
+    .surprise-message .text-link {
+      color: #fff;
+    }
+
+    .surprise-message .message-stamp {
+      color: #ffd8e7;
+    }
+
+    .surprise-message .text-link {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .surprise-message[hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div id="petal-layer" class="petal-layer" aria-hidden="true"></div>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar navbar-expand-lg birthday-nav" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand brand-mark" href="#home" aria-label="Back to top">
+        <span class="brand-heart">♡</span> A little birthday magic
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#birthdayNav" aria-controls="birthdayNav"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+     
+    </div>
+  </nav>
+
+  <main>
+    <!-- 01 / HERO -->
+    <section class="hero-section section-pad" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-line"></span>
+            TODAY IS ALL ABOUT YOU
+            <span class="eyebrow-line"></span>
+          </span>
+
+          <p class="hero-kicker">A tiny corner of the internet, made with love ♡</p>
+
+          <h1>
+    Happy Birthday,<br>
+    <em id="heroName">Theresa</em><span class="hero-exclamation">!</span>
+</h1>
+
+          <p class="hero-description">
+            To my favorite human, my partner in questionable decisions,
+            and the friend who makes ordinary days feel a little more magical.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-rose btn-lg" href="#surprise">
+              Open your surprise <i class="bi bi-arrow-down-right"></i>
+            </a>
+            <span class="tiny-note"><i class="bi bi-heart-fill"></i> made just for you</span>
+          </div>
+
+          <div class="hero-signature">
+            Your forever friend, <span>someone who adores you</span>
+          </div>
+        </div>
+
+        <div class="hero-art reveal reveal-delay">
+          <div class="hero-halo"></div>
+
+          <div class="hero-image-frame">
+            <img
+              src="assets/images/6.jpeg"
+              alt="A special memory with my best friend"
+              onerror="this.onerror=null;this.src='assets/images/2.jpeg';">
+
+            <div class="image-caption">
+              <span class="caption-sparkle">✦</span>
+              <span>the world is brighter with you in it</span>
+            </div>
+          </div>
+
+          <span class="float-sticker sticker-one">birthday<br>bestie ♡</span>
+          <span class="float-sticker sticker-two"><i class="bi bi-stars"></i> your day!</span>
+          <span class="hero-doodle doodle-one">✿</span>
+          <span class="hero-doodle doodle-two">♡</span>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#surprise">
+        <span class="scroll-cue-dot"></span> KEEP THE MAGIC GOING
+      </a>
+    </section>
+
+    <!-- 02 / SURPRISE REVEAL -->
+    <section class="surprise-section section-pad" id="surprise">
+      <div class="container narrow-container text-center">
+        <span class="section-overline reveal">CHAPTER ONE · A LITTLE SECRET</span>
+
+        <h2 class="section-title reveal">
+          Psst… there's <em>something</em><br class="d-none d-md-block">
+          just for you.
+        </h2>
+
+        <p class="section-intro reveal">
+          Because one birthday message could never be enough for someone
+          as wonderful (and mildly chaotic) as you.
+        </p>
+
+        <div class="gift-stage reveal">
+          <div class="gift-sparkle sparkle-a">✦</div>
+          <div class="gift-sparkle sparkle-b">✧</div>
+          <div class="gift-sparkle sparkle-c">♡</div>
+
+          <button class="gift-box" id="giftReveal" type="button"
+            aria-label="Open your birthday surprise" aria-expanded="false">
+            <span class="gift-lid"><span class="gift-bow"></span></span>
+            <span class="gift-body">
+              <span class="gift-ribbon"></span>
+              <span class="gift-heart">♡</span>
+            </span>
+          </button>
+
+          <p class="gift-instruction" id="giftInstruction">
+            Tap the gift. Go on, you know you want to.
+          </p>
+
+          
+<div class="surprise-message" id="surpriseMessage" hidden>
+
+    <!-- Birthday Image -->
+    <div class="surprise-image">
+        <img
+            src="assets/images/2.jpeg"
+            alt="A special birthday memory with Theresa"
+            loading="lazy"
+        >
+    </div>
+
+    <span class="message-stamp">A NOTE FOR YOU</span>
+
+    <h3>You're a pretty big deal. 💗</h3>
+
+    <p>
+        Thank you for being the person I can laugh with until my stomach
+        hurts, talk to about absolutely nothing, and count on when life
+        gets messy. Today, you get all the love you so freely give everyone else.
+    </p>
+
+    <a href="#cake" class="text-link">
+        Okay, birthday star — let's make a wish
+        <i class="bi bi-arrow-down-right"></i>
+    </a>
+
+</div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / BIRTHDAY CAKE -->
+    <section class="cake-section section-pad" id="cake">
+      <div class="container cake-layout">
+        <div class="cake-copy reveal">
+          <span class="section-overline">CHAPTER TWO · YOUR WISH</span>
+
+          <h2 class="section-title">
+            Make a wish.<br>
+            <em>Make it a big one.</em>
+          </h2>
+
+          <p class="section-intro">
+            Take a tiny pause, think of something that makes your heart happy,
+            and when you're ready, blow out your virtual candles.
+          </p>
+
+          <button class="btn btn-rose btn-lg" id="blowCandles" type="button">
+            <i class="bi bi-wind"></i> Blow out the candles
+          </button>
+
+          <p class="cake-feedback" id="cakeFeedback" aria-live="polite">
+            Your wish is safe with me. 🤫
+          </p>
+        </div>
+
+        <div class="cake-scene reveal reveal-delay"
+          aria-label="Illustration of a birthday cake with three candles">
+          <div class="cake-glow"></div>
+          <div class="cake-confetti" id="cakeConfetti" aria-hidden="true"></div>
+
+          <div class="cake">
+            <div class="candle-row">
+              <div class="candle candle-pink"><span class="flame"></span></div>
+              <div class="candle candle-gold"><span class="flame"></span></div>
+              <div class="candle candle-lilac"><span class="flame"></span></div>
+            </div>
+
+            <div class="cake-top"></div>
+
+            <div class="cake-tier tier-top">
+              <span class="icing-drip"></span>
+              <span class="cake-dot dot-one"></span>
+              <span class="cake-dot dot-two"></span>
+              <span class="cake-dot dot-three"></span>
+            </div>
+
+            <div class="cake-tier tier-bottom">
+              <span class="icing-drip"></span>
+              <span class="cake-flower flower-one">✿</span>
+              <span class="cake-flower flower-two">✿</span>
+              <span class="cake-flower flower-three">✿</span>
+            </div>
+
+            <div class="cake-plate"></div>
+          </div>
+
+          <div class="cake-side-note">wishes &amp; sprinkles <span>♡</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / PHOTO MEMORIES -->
+    <section class="memories-section section-pad" id="memories">
+      <div class="container">
+        <div class="text-center memories-heading">
+          <span class="section-overline reveal">CHAPTER THREE · OUR LITTLE WORLD</span>
+
+          <h2 class="section-title reveal">
+            A thousand memories,<br>
+            <em>one amazing you.</em>
+          </h2>
+
+          <p class="section-intro reveal">
+            Sixteen little pieces of our story. Tap any photo to see it bigger
+            and read a little birthday wish made just for you.
+          </p>
+        </div>
+
+        <div class="memory-grid" id="memoryGrid">
+
+          <!-- PHOTO 01 -->
+          <button class="memory-card memory-tall reveal" type="button"
+            data-full="assets/images/1.jpeg"
+            data-caption="Happy Birthday to my favorite human! May your life be filled with happiness, love, and unlimited cake.">
+            <span class="photo-wrap">
+              <img loading="lazy" src="assets/images/WhatsApp Image 2026-10-19 at 10.42.50 PM.JPEG" alt="A special memory with my best friend">
+            </span>
+            <span class="polaroid-caption"></span>
+            <span class="photo-number">01</span>
+          </button>
+
+          <!-- PHOTO 02 -->
+          <button class="memory-card memory-wide reveal reveal-delay" type="button"
+            data-full="assets/images/2.jpeg"
+            data-caption="Life is so much better with you in it. Thank you for making ordinary days unforgettable.">
+            <span class="photo-wrap">
+              <img loading="lazy" src="assets/images/2.jpeg" alt="A beautiful memory together">
+            </span>
+            <span class="polaroid-caption"></span>
+            <span class="photo-number">02</span>
+          </button>
+
+          <!-- PHOTO 03 -->
+          <button class="memory-card reveal" type="button"
+            data-full="assets/images/3.jpeg"
+            data-caption="Happy Birthday! Stay weird, stay wonderful, and please never become a normal person.">
+            <span class="photo-wrap">
+              <img loading="lazy" src="assets/images/3.jpeg" alt="A fun moment with my best friend">
+            </span>
+            <span class="polaroid-caption"></span>
+            <span class="photo-number">03</span>
+          </button>
+
+          <!-- PHOTO 04 -->
+          <button class="memory-card memory-offset reveal" type="button"
+            data-full="assets/images/4.jpeg"
+            data-caption="Some people come into our lives and make everything brighter. You're one of those rare people.">
+            <span class="photo-wrap">
+              <img loading="lazy" src="assets/images/4.jpeg" alt="A precious friendship moment">
+            </span>
+            <span class="polaroid-caption"></span>
+            <span class="photo-number">04</span>
+          </button>
+
+          <!-- PHOTO 05 -->
+          <button class="memory-card reveal reveal-delay" type="button"
+            data-full="assets/images/5.jpeg"
+            data-caption="Wishing you a year full of laughter, unexpected adventures, beautiful surprises, and dreams coming true.">
+            <span class="photo-wrap">
+              <img loading="lazy" src="assets/images/5.jpeg" alt="A happy moment with my best friend">
+            </span>
+            <span class="polaroid-caption"></span>
+            <span class="photo-number">05</span>
+          </button>
+
+          <!-- PHOTO 06 -->
+          <button class="memory-card memory-wide reveal" type="button"
+            data-full="assets/images/6.jpeg"
+            data-caption="You're not getting older. You're just becoming a limited-edition classic. Happy Birthday!">
+            <span class="photo-wrap">
+              <img loading="lazy" src="assets/images/13.jpeg" alt="A favorite photo together">
+            </span>
+            <span class="polaroid-caption"></span>
+            <span class="photo-number">06</span>
+          </button>
+
+          <!-- PHOTO 07 -->
+          <button class="memory-card reveal" type="button"
+            data-full="assets/images/7.jpeg"
+            data-caption="No matter how much life changes, I hope we always find reasons to laugh together like this.">
+            <span class="photo-wrap">
+              <img loading="lazy" src="assets/images/14.jpeg" alt="A joyful memory with my best friend">
+            </span>
+            <span class="polaroid-caption"></span>
+            <span class="photo-number">07</span>
+          </button>
+
+          <!-- PHOTO 08 -->
+          <button class="memory-card memory-tall reveal reveal-delay" type="button"
+            data-full="assets/images/8.jpeg"
+            data-caption="Thank you for being someone I can laugh with, talk to, and count on. You mean more than words can say.">
+            <span class="photo-wrap">
+              <img loading="lazy" src="assets/images/11.jpeg" alt="A meaningful friendship memory">
+            </span>
+            <span class="polaroid-caption"></span>
+            <span class="photo-number">08</span>
+          </button>
+
+          <!-- PHOTO 09 -->
+          <button class="memory-card memory-wide reveal" type="button"
+            data-full="assets/images/9.jpeg"
+            data-caption="May your problems be tiny, your happiness be huge, and your birthday cake be absolutely enormous.">
+            <span class="photo-wrap">
+              <img loading="lazy" src="assets/images/7.jpeg" alt="A fun and happy memory">
+            </span>
+            <span class="polaroid-caption"></span>
+            <span class="photo-number">09</span>
+          </button>
+
+          <!-- PHOTO 10 -->
+          <button class="memory-card reveal" type="button"
+            data-full="assets/images/10.jpeg"
+            data-caption="Here's to all the memories we've made and all the beautiful moments that are still waiting for us.">
+            <span class="photo-wrap">
+              <img loading="lazy" src="assets/images/10.jpeg" alt="A memorable moment together">
+            </span>
+            <span class="polaroid-caption"></span>
+            <span class="photo-number">10</span>
+          </button>
+
+          <!-- PHOTO 11 -->
+          <button class="memory-card memory-offset reveal" type="button"
+            data-full="assets/images/11.jpeg"
+            data-caption="You deserve every good thing this world has to offer. Never stop believing in yourself and your dreams.">
+            <span class="photo-wrap">
+              <img loading="lazy" src="assets/images/12.jpeg" alt="A special photo of my best friend">
+            </span>
+            <span class="polaroid-caption"></span>
+            <span class="photo-number">11</span>
+          </button>
+
+        </div>
+
+        <p class="gallery-note">
+          <i class="bi bi-stars"></i>
+          16 memories, a thousand smiles, and one amazing best friend.
+          Happy Birthday! 💛
+        </p>
+
+        <!-- EXTRA BIRTHDAY WISH -->
+        <div class="gallery-birthday-wish reveal">
+          <span class="wish-sparkle">✦</span>
+          <p class="wish-label">A LITTLE WISH FOR YOU</p>
+
+          <h3>May your life shine brighter than all the candles on your cake. ✨</h3>
+
+          <p>
+            May every new day bring you something to smile about, every dream
+            bring you closer to happiness, and every year give us more memories
+            to laugh about. The world is lucky to have you — and I'm even luckier
+            to call you my best friend. Happy Birthday! 💛
+          </p>
+
+          <span class="wish-signature">With love, your forever friend ♡</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / LETTER -->
+    <section class="letter-section section-pad" id="letter">
+      <div class="container letter-layout">
+        <div class="letter-intro reveal">
+          <span class="section-overline">CHAPTER FOUR · FROM MY HEART</span>
+
+          <h2 class="section-title">
+            A few things I<br>
+            <em>need you to know.</em>
+          </h2>
+
+          <p class="section-intro">
+            Some feelings deserve more than a text message. So here's a little letter, just for you.
+          </p>
+
+          <div class="letter-decoration">
+            <span>with love, always</span><b>♡</b>
+          </div>
+        </div>
+
+        <div class="letter-paper-wrap reveal reveal-delay">
+          <div class="letter-paper">
+            <div class="letter-paper-top">
+              <span>FOR YOUR EYES ONLY</span><span>♡</span>
+            </div>
+
+            <p class="letter-salutation">Dear <span id="letterName">bestie</span>,</p>
+
+            <div class="letter-body" id="letterBody">
+              <p>
+                First of all, happy birthday to one of my favorite humans on this
+                entire planet. Yes, you're getting a whole website. No, you are
+                absolutely not allowed to make fun of how much effort went into this.
+                (Okay, maybe a little.)
+              </p>
+
+              <p>
+                Honestly, life is so much better with you in it. Thank you for every
+                ridiculous conversation, every perfectly timed laugh, every
+                “tell me everything” moment, and for being someone I can be completely
+                myself around.
+              </p>
+
+              <p>
+                I hope this new chapter brings you the kind of happiness that sneaks
+                up on you, the courage to chase the things you dream about, people who
+                love you properly, and a thousand little reasons to smile. I hope you
+                never forget how loved, capable, and wonderfully you you are.
+              </p>
+
+              <p>
+                Whatever life looks like next, I’m cheering for you. Always. Now go
+                eat cake, accept compliments, and pretend to be surprised when
+                everyone makes a fuss over you. You deserve every second of it.
+              </p>
+            </div>
+
+            <p class="letter-signoff">All my love, all the time,</p>
+            <p class="letter-signature">Your best friend <span>♡</span></p>
+
+            <div class="letter-stamp">SPECIAL<br>DELIVERY</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / FUTURE WISHES -->
+    <section class="wishes-section section-pad" id="wishes">
+      <div class="container">
+        <div class="text-center wishes-heading">
+          <span class="section-overline reveal">CHAPTER FIVE · YOUR NEXT CHAPTER</span>
+
+          <h2 class="section-title reveal">
+            The world is lucky<br>
+            to have <em>you in it.</em>
+          </h2>
+
+          <p class="section-intro reveal">
+            A few little wishes for the year ahead — and a reminder that you deserve the very best.
+          </p>
+        </div>
+
+        <div class="wishes-grid">
+          <article class="wish-card reveal">
+            <span class="wish-icon"><i class="bi bi-sun"></i></span>
+            <span class="wish-number">01 / JOY</span>
+            <h3>More belly laughs</h3>
+            <p>
+              May your days be full of people, places, and tiny moments that make your heart feel light.
+            </p>
+          </article>
+
+          <article class="wish-card wish-card-raised reveal reveal-delay">
+            <span class="wish-icon"><i class="bi bi-stars"></i></span>
+            <span class="wish-number">02 / COURAGE</span>
+            <h3>Big, brave dreams</h3>
+            <p>
+              May you trust yourself enough to try, grow through the hard bits, and celebrate every little win.
+            </p>
+          </article>
+
+          <article class="wish-card reveal reveal-delay-2">
+            <span class="wish-icon"><i class="bi bi-heart"></i></span>
+            <span class="wish-number">03 / LOVE</span>
+            <h3>Love that feels like home</h3>
+            <p>
+              May you always be surrounded by kindness, honest people, and love that never asks you to shrink.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / GRAND FINALE -->
+    <section class="finale-section section-pad" id="finale">
+      <div class="finale-stars" aria-hidden="true">✦　✧　♡　✦　✧　♡　✦</div>
+
+      <div class="container text-center finale-content reveal">
+        <span class="finale-eyebrow">ONE LAST THING…</span>
+
+        <p class="finale-small">
+          If you forget everything else today, remember this:
+        </p>
+
+        <h2>you are loved.<br><em>so, so much.</em></h2>
+
+        <div class="finale-heart">♡</div>
+
+        <p class="finale-message">
+          Happy Birthday, <span id="finalName">Theresa</span>.<br>
+          Here's to another year of being wonderfully, unapologetically you.
+        </p>
+
+      
+      </div>
+
+      <p class="footer-note">
+        Made with an unreasonable amount of love <span>♡</span>
+      </p>
+    </section>
+  </main>
+
+  <!-- PERSISTENT MUSIC PLAYER -->
+  <div class="music-player" id="musicPlayer">
+    <button class="music-play" id="musicToggle" type="button"
+      aria-label="Play birthday music" aria-pressed="false">
+      <i class="bi bi-play-fill"></i>
+    </button>
+
+    <div class="music-info">
+      <span class="music-label">A SONG FOR YOU</span>
+      <span class="music-track" id="musicTrackName">Your favorite song</span>
+    </div>
+
+    <div class="music-bars" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i>
+    </div>
+<audio
+    id="birthdayAudio"
+    autoplay
+    loop
+    preload="auto"
+    playsinline
+>
+    <source src="assets/audio/Aeroplane.mp3" type="audio/mpeg">
+</audio>
+  </div>
+
+  <!-- PHOTO LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true"
+    aria-label="Photo viewer" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photo viewer">
+      <i class="bi bi-x-lg"></i>
+    </button>
+
+    <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous photo">
+      <i class="bi bi-chevron-left"></i>
+    </button>
+
+    <figure class="lightbox-figure">
+      <img id="lightboxImage" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+
+    <button class="lightbox-arrow lightbox-next" id="lightboxNext" type="button" aria-label="Next photo">
+      <i class="bi bi-chevron-right"></i>
+    </button>
+  </div>
+
+  <div class="toast-message" id="toastMessage" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+    const heroName = document.getElementById("heroName");
+
+    if (heroName) {
+        heroName.textContent = "Theresa";
+    }
+});
+</script>
+  <script src="js/main.js"></script>
+</body>
+</html>
